@@ -1,0 +1,6 @@
+# MIT 18.01 + 18.02 calculus -- numerical verification library
+# Python 3.11 (shared csdiy venv: D:\Project\_csdiy\.venv-ml)
+# Only the packages actually imported by this repo.
+numpy>=1.24
+matplotlib>=3.7
+pytest>=7.0
