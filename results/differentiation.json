@@ -1,0 +1,43 @@
+{
+  "derivative_error_orders": {
+    "forward": 1.0040181282109755,
+    "central": 1.999908712967442,
+    "richardson": 3.3916358402403635
+  },
+  "point_checks": {
+    "d/dx sin @1 (central)": {
+      "numeric": 0.5403023058569989,
+      "exact": 0.5403023058681398,
+      "abs_err": 1.1140866007508521e-11
+    },
+    "d/dx sin @1 (richardson)": {
+      "numeric": 0.5403023058568787,
+      "exact": 0.5403023058681398,
+      "abs_err": 1.1261103161075425e-11
+    },
+    "d2/dx2 x^3 @2": {
+      "numeric": 12.000000282341716,
+      "exact": 12.0,
+      "abs_err": 2.823417162289843e-07
+    },
+    "d3/dx3 x^3 (nth)": {
+      "numeric": 5.999999999999997,
+      "exact": 6.0,
+      "abs_err": 2.6645352591003757e-15
+    }
+  },
+  "newton": {
+    "sqrt2": {
+      "root": 1.4142135623730951,
+      "iters": 5,
+      "abs_err": 0.0
+    },
+    "dottie_cos_fixed_point": {
+      "root": 0.7390851332151606,
+      "iters": 4,
+      "residual": 1.1102230246251565e-16
+    },
+    "bisection_sqrt2_iters": 39,
+    "secant_sqrt2_iters": 7
+  }
+}

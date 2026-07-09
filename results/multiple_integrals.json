@@ -1,0 +1,43 @@
+{
+  "unit_disk_area": {
+    "cartesian_typeI": 3.1415352411764172,
+    "monte_carlo": 3.141576,
+    "monte_carlo_stderr": 0.00164219494464695,
+    "exact_pi": 3.141592653589793,
+    "cartesian_abs_err": 5.7412413375868e-05,
+    "monte_carlo_abs_err": 1.6653589792969825e-05
+  },
+  "int_x_plus_y_unit_square": {
+    "numeric": 1.0,
+    "exact": 1.0
+  },
+  "unit_ball_volume": {
+    "triple_integral_indicator": 4.186559670781893,
+    "monte_carlo": 4.192624,
+    "monte_carlo_stderr": 0.0028251456594858967,
+    "exact": 4.1887902047863905,
+    "monte_carlo_abs_err": 0.0038337952136098252
+  },
+  "gaussian_integral": {
+    "monte_carlo": 3.1468963611010508,
+    "monte_carlo_stderr": 0.010413622821864886,
+    "exact_pi": 3.141592653589793,
+    "abs_err": 0.005303707511257638
+  },
+  "mc_error_vs_N": {
+    "N": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "abs_err": [
+      0.02159265358979301,
+      0.025592653589793013,
+      0.017592653589793006,
+      0.007807346410206861,
+      0.001127346410207064
+    ]
+  }
+}

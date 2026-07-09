@@ -1,0 +1,76 @@
+MIT 18.01 + 18.02 calculus -- numerical verification run
+python: 3.11.2
+======================================================================
+Demo 01: differentiation & Newton (18.01 Units 1-2)
+======================================================================
+Empirical error orders (log-log slope):
+  forward    : ~ h^1.00
+  central    : ~ h^2.00
+  richardson : ~ h^3.39
+  d/dx sin @1 (central)      = 0.5403023059  (exact 0.540302)
+  d/dx sin @1 (richardson)   = 0.5403023059  (exact 0.540302)
+  d2/dx2 x^3 @2              = 12.0000002823  (exact 12.000000)
+  d3/dx3 x^3 (nth)           = 6.0000000000  (exact 6.000000)
+  Newton sqrt(2) = 1.414213562373095 in 5 iters (bisection took 39)
+  Newton cos(x)=x -> 0.739085133215161 in 4 iters
+saved results/differentiation.json + 2 figures
+
+======================================================================
+Demo 02: integration & applications (18.01 Units 3-4)
+======================================================================
+  int_0^1 x^2 = 1/3        simpson=0.333333333333  err=5.55e-17
+  int_0^pi sin = 2         simpson=2.000000000001  err=1.08e-12
+  int_0^1 4/(1+x^2) = pi   simpson=3.141592653590  err=4.44e-16
+Empirical convergence orders (error ~ n^-p):
+  left     : p ~ 0.99
+  midpoint : p ~ 2.00
+  trapezoid: p ~ 2.00
+  simpson  : p ~ 4.00
+  arc length cosh[0,1]  = 1.1752011936 (exact sinh 1 = 1.1752011936)
+  cone lateral area     = 4.4428829382 (exact pi*sqrt2 = 4.4428829382)
+saved results/integration.json + 2 figures
+
+======================================================================
+Demo 03: Taylor series convergence & error (18.01 Unit 5)
+======================================================================
+  exp(1)       order 25: 2.718281828459 (exact 2.718281828459, err 0.00e+00)
+  sin(0.5)     order 15: 0.479425538604 (exact 0.479425538604, err 0.00e+00)
+  arctan(0.5)  order 25: 0.463647609225 (exact 0.463647609001, err 2.24e-10)
+  ln(1.5)      order 60: 0.405465108108 (exact 0.405465108108, err 0.00e+00)
+  Lagrange bound holds for every order 1..10 on e^x[0,1]: True
+  ln(1.5) err @order25 = 3.87e-10  vs  ln(2) boundary err = 1.96e-02 (slow!)
+saved results/series.json + 2 figures
+
+======================================================================
+Demo 04: gradient / divergence / curl (18.02 Units 2-4)
+======================================================================
+  grad(x^2+y^2+z^2)@(1,2,3) = [2. 4. 6.]  (exact [2,4,6])
+  D_(1,1,1) f = 6.92820323  (exact 6.92820323)
+  laplacian = 6.00000014 (exact 6)
+  radial (x,y,z)           div=+3.000000 curl=[0. 0. 0.]  conservative=True
+  rotation (-y,x,0)        div=+0.000000 curl=[0. 0. 2.]  conservative=False
+  conservative grad(xyz)   div=+0.000000 curl=[-2.77555756e-10 -2.77555756e-10 -2.22044605e-10]  conservative=True
+saved results/vector_fields.json + 2 figures
+
+======================================================================
+Demo 05: multiple integrals & Monte-Carlo (18.02 Units 3-4)
+======================================================================
+  disk area: Cartesian=3.141535 (err 5.7e-05), MC=3.1416+/-0.0016, exact=3.141593
+  ball volume: triple=4.1866, MC=4.1926+/-0.0028, exact=4.188790
+  int e^-(x^2+y^2) dA = 3.14690+/-0.01041 (exact pi=3.14159)
+saved results/multiple_integrals.json + 2 figures
+
+======================================================================
+Demo 06: line/surface integrals & theorems (18.02 Units 3-4)
+======================================================================
+  work (-y,x) around circle = 6.28318531 (exact 2pi=6.28318531)
+  work conservative loop    = -8.56e-11 (exact 0)
+  unit-circle arc length    = 6.28318531 (exact 2pi)
+  Green: circulation=6.283185  area-integral=6.282266 (exact 2pi=6.283185)
+  sphere area = 12.566371 (exact 4pi=12.566371)
+  flux (x,y,z) through sphere = 12.566371 (exact 4pi)
+  Divergence thm box: flux=18.000000 volume-int=18.000000 (exact 18)
+  Stokes disk: circulation=6.283185 curl-flux=6.283185 (exact 2pi)
+saved results/line_surface.json + 2 figures
+
+TOTAL wall time: 38.6 s

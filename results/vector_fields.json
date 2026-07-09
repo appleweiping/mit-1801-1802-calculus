@@ -1,0 +1,70 @@
+{
+  "scalar_field_x2y2z2": {
+    "gradient": [
+      2.000000000279556,
+      3.9999999996709334,
+      6.000000000838668
+    ],
+    "gradient_exact": [
+      2.0,
+      4.0,
+      6.0
+    ],
+    "grad_abs_err": 9.432921061961964e-10,
+    "dir_deriv_(1,1,1)": 6.92820323073113,
+    "dir_deriv_exact": 6.92820323027551,
+    "laplacian": 6.000000141170858,
+    "laplacian_exact": 6.0
+  },
+  "fields": {
+    "radial (x,y,z)": {
+      "divergence": 3.000000000086267,
+      "curl": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "curl_exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "curl_abs_err": 0.0,
+      "is_conservative": true,
+      "divergence_exact": 3.0,
+      "div_abs_err": 8.626699354863376e-11
+    },
+    "rotation (-y,x,0)": {
+      "divergence": 0.0,
+      "curl": [
+        0.0,
+        0.0,
+        1.999999999946489
+      ],
+      "curl_exact": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "curl_abs_err": 5.3510973430093145e-11,
+      "is_conservative": false,
+      "divergence_exact": 0.0,
+      "div_abs_err": 0.0
+    },
+    "conservative grad(xyz)": {
+      "divergence": 0.0,
+      "curl": [
+        -2.7755575615628914e-10,
+        -2.7755575615628914e-10,
+        -2.220446049250313e-10
+      ],
+      "curl_exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "curl_abs_err": 4.5097472448829336e-10,
+      "is_conservative": true
+    }
+  }
+}

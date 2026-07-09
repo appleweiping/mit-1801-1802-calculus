@@ -1,0 +1,36 @@
+{
+  "line_integrals": {
+    "work_rotation_around_circle": 6.283185307701546,
+    "exact": 6.283185307179586,
+    "abs_err": 5.219593646188514e-10,
+    "work_conservative_closed_loop": -8.564404360865962e-11,
+    "exact_zero": 0.0,
+    "unit_circle_arclength": 6.283185307701545
+  },
+  "green_theorem": {
+    "circulation": 6.2831853077034605,
+    "double_integral_curl": 6.28226641070149,
+    "exact": 6.283185307179586,
+    "sides_abs_diff": 0.0009188970019708975
+  },
+  "unit_sphere": {
+    "surface_area": 12.56637062588527,
+    "area_exact": 12.566370614359172,
+    "area_abs_err": 1.1526097409841896e-08,
+    "outward_flux_radial": 12.56637062588527,
+    "flux_exact": 12.566370614359172,
+    "flux_abs_err": 1.1526097409841896e-08
+  },
+  "divergence_theorem_box": {
+    "surface_flux": 18.0,
+    "volume_div_integral": 17.99999999992056,
+    "exact": 18.0,
+    "sides_abs_diff": 7.94386778579792e-11
+  },
+  "stokes_theorem_disk": {
+    "boundary_circulation": 6.2831853077034605,
+    "curl_flux": 6.283185307821161,
+    "exact": 6.283185307179586,
+    "sides_abs_diff": 1.177005160002409e-10
+  }
+}
